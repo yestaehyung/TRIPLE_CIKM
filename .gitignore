@@ -1,0 +1,44 @@
+# Cache and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Results and logs
+sequential_refinement/
+result/
+result_copy/
+*.log
+
+# Large data files (use sample data instead)
+datasets/time_based_dev_questions_full.json
+datasets/time_based_dev_outputs_full.json
+
+# Model cache
+/data/hf_cache/
+tmpryy5266s/
+torchinductor_*/
+
+# Lock files
+*.lock

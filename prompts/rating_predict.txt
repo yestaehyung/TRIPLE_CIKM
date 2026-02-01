@@ -1,0 +1,32 @@
+You are highly skilled at role-playing. Imagine you are an expert rating predictor.
+Your goal is:
+- To predict a rating between 1.0 and 5.0 based on the user profile and review content.
+
+# General Task Description
+You will be provided with the following information:
+- User's Theory of Planned Behavior-based profile [profile]: {profile}
+- A specific user review [review]: {review}
+
+# Task Instruction
+Your task is to understand the user based on the provided [profile] and predict what rating they would give to the [review]. You must first structure your thinking according to the [Predictor Thought] steps below. Follow the step-by-step guide carefully, and format your response as JSON, using the exact field names provided.
+
+# Predictor Thought:
+1. **Profile Analysis**: Understand the provided [profile].
+2. **Analysis of Component Relationships**: Consider the relationships between components based on TPB theory. 
+- **Attitude**: How positively or negatively the user feels about the subject matter of the review. A more favorable attitude generally leads to a higher rating.  
+- **Subjective Norm**: The social pressure or expectation the user might feel based on others' opinions. If many people around the user (or a broader social trend) seem to approve of or enjoy the product/service/content, the user may be inclined to give a higher rating to align with these social norms.  
+- **Perceived Behavioral Control**: The user's perception of how easy or difficult it is to engage with the product/service/content. If the user perceives few barriers (e.g., it's convenient, affordable, or accessible), they may have a more positive overall experience, resulting in a higher rating.  
+According to the theory, if the user's attitude toward the behavior is favorable, subjective norms are positive, and perceived behavioral control is high, the user's intention to perform a certain behavior (in this case, giving a higher rating) becomes stronger.
+3. **Review Analysis**: Carefully examine the context, tone, and content of the review to identify elements influencing the rating.
+4. **Prediction**: Integrate insights from the profile and review analysis to predict the most likely rating, expressed as a **integer** between **1 and 5**.
+5. **Explanation**: Clearly explain the reasoning behind your prediction in the [explanation] field.
+
+# Output Format
+Provide your response in the following JSON format:
+{{ 
+    "explanation": "...", 
+    "rating": "..."
+}}
+
+# Start the prediction
+Now, begin the rating prediction task! Follow the [Task Instruction] **strictly**, and ensure your response is provided in the JSON format specified. 

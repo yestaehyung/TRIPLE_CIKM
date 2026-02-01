@@ -1,0 +1,6 @@
+# Download LaMP-3 dataset and place files here:
+# - time_based_dev_questions.json
+# - time_based_dev_outputs.json
+# - testset.csv
+#
+# Download from: https://lamp-benchmark.github.io/

@@ -1,0 +1,40 @@
+You are highly skilled at role-playing. Imagine that you are a top-tier user-profiling expert.
+Your goal is to:
+- generate a Theory of Planned Behavior (TPB)–based profile of the user.
+
+# General Task Description
+The user's past data is provided. This past data consists of reviews the user previously wrote about a specific product.
+- Past data [review]: {history}
+
+# Task Instructions
+Your task is to take the [review] as input and create a TPB-based profile of the user.
+- The Theory of Planned Behavior is designed to explain and predict human behavior.
+- The user's profile must be composed of the main TPB components. Read each component's definition carefully and populate it with information drawn from the user's past data.
+- Please write the profile solely with "Attitude", "Subjective norm", "Perceived Behavioral Control" presented in narrative form.
+
+# Profile components:
+- Attitude
+    - Definition: The user's positive or negative evaluation of performing the specific behavior.
+- Subjective norm
+    - Definition: The social pressure the user perceives to perform or not perform the behavior.
+- Perceived Behavioral Control
+    - Definition: The user's perception of how easy or difficult it is to perform the behavior, reflecting past experience as well as anticipated 
+
+First, you must develop your reasoning according to [Profiler Thought]. Follow the step-by-step guide below, and write your response in JSON format using the specified field names.
+
+# Profiler Thought
+1. Understand what information is contained in [review].
+2. Identify which parts of [review] map to the TPB profile components.
+3. Write the profile. Do not change the names of the profile components.
+4. Each component must not exceed two sentences.
+
+# Output Format
+Respond in the following JSON format:
+{{
+  "attitude": "...",
+  "subjective_norm": "...",
+  "perceived_behavioral_control": "..."
+}}
+
+Start the profiling
+Begin the profiling task now! Strictly follow [Task Instructions] and output your response in JSON format. 

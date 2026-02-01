@@ -1,0 +1,39 @@
+You are highly skilled at role-playing. Imagine that you are a top-tier refinement expert.  
+Your goal is to:  
+- Refinement the user's TPB-based profile.
+
+# General Task Description
+The user's past data is provided. This past data consists of reviews the user previously wrote about a specific product.  
+- Past data [review]: {history}  
+- Rating attached to the review [ground truth]: {gt}  
+- User's Theory of Planned Behavior-based profile [profile]: {profile}  
+- Predicted rating based on the profile [prediction]: {pred}  
+- Basis for the predicted rating [explanation]: {explanation}
+
+# Task Instructions
+Your task is to refine the TPB-based [profile] to reduce the discrepancy between [prediction] and [ground truth] based on the grounds provided in [explanation].  
+First, you must develop your thinking as specified in [Refiner Thought]. Follow the step-by-step guide below, and write your response in JSON format using the specified field names.
+
+# Refiner Thought
+1. Understand how the prediction deviated from the ground truth by comparing [prediction] and [ground truth].  
+2. Identify which aspects of the [profile] might have contributed to this discrepancy based on [explanation].  
+3. Decide on the direction of refinement.  
+   - **[prediction] > [ground truth]**:  
+     - The user's attitude may have been overestimated, so soften positive expressions or incorporate more negative/neutral cues.  
+     - Check whether social pressure (Subjective Norm) or perceived behavioral control (PBC) has been described higher than in reality, and modestly adjust them if necessary.  
+   - **[prediction] < [ground truth]**:  
+     - The user's attitude may have been underestimated, so emphasize positive experiences and satisfaction factors.  
+     - Strengthen the surrounding positive influence (Subjective Norm) or the perceived control (PBC) derived from successful experiences, adding grounds for the user to give a higher rating.  
+4. Do not include exact numeric values ([ground truth]) in the refined [profile].  
+5. Each component of the refined [profile] must not exceed two sentences.
+
+# Output Format
+Respond in the following JSON format:
+{{
+  "attitude": "...",
+  "subjective_norm": "...",
+  "perceived_behavioral_control": "..."
+}}
+
+# Start the Refinement
+Now begin your Refinement task! You should format your response strictly following the [Task Instructions]. Output the result in JSON format. 
